@@ -1,0 +1,9 @@
+requisito,contrato,implementacion,prueba,estado
+H01-R1,modo activo y transición,vmar_hybrid_advance,hybrid_contract cambio de modo,pass macOS
+H01-R2,integracion delegada a vMAR,integrate,hybrid_contract con vmar_step,pass macOS
+H01-R3,direccion de guarda,crosses,casos rising falling either,pass macOS
+H01-R4,biseccion tolerancias y límite,vmar_hybrid_advance,cruce y límite de iteraciones,pass macOS
+H01-R5,prioridad de evento,vmar_hybrid_advance,empate con prioridad menor,pass macOS
+H01-R6,reinicio y modo destino,vmar_hybrid_advance,contrato C y oraculo R,pass macOS
+H01-R7,dimension y workspace,vmar_hybrid_workspace_required,estado bidimensional y consumidor externo,pass macOS
+H01-R8,atomicidad de salidas ante error,vmar_hybrid_advance,workspace campo guarda reset localizacion,pass macOS

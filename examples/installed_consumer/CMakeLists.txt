@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.21)
+project(hybrid_external_consumer C)
+find_package(vMARHybrid 0.1.0 EXACT CONFIG REQUIRED)
+add_executable(hybrid_external_consumer main.c)
+target_link_libraries(hybrid_external_consumer PRIVATE vmar::hybrid)
